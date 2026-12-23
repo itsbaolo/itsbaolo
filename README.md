@@ -27,7 +27,7 @@ VPN  private DNS
 <samp>Native Windows app for watching films from a Jellyfin server. It plays the original file with libmpv and draws the interface in the same OpenGL window, with no embedded browser. <a href="https://github.com/itsbaolo/pellicola/releases/latest">Download the latest version</a>.</samp>
 
 <samp><a href="https://github.com/itsbaolo/itsbaolo"><b>itsbaolo/</b></a> JavaScript, GitHub Actions</samp><br>
-<samp>This page. A script reads the commits I make, private ones included, and redraws the stats below every Monday. No external services, no dependencies.</samp>
+<samp>This page. A script reads the commits I make, private ones included, and redraws the stats below every morning. No external services, no dependencies.</samp>
 
 <samp><b>homelab/</b> Proxmox, LXC, Docker</samp><br>
 <samp>The Proxmox server I set up and run at home: self-hosted services in isolated containers, behind a reverse proxy, a VPN and my own private DNS. It has no public repository.</samp>
@@ -74,7 +74,7 @@ VPN  DNS privato
 <samp>App nativa per Windows per guardare i film di un server Jellyfin. Riproduce il file originale con libmpv e disegna l'interfaccia nella stessa finestra OpenGL, senza un browser incorporato. <a href="https://github.com/itsbaolo/pellicola/releases/latest">Scarica l'ultima versione</a>.</samp>
 
 <samp><a href="https://github.com/itsbaolo/itsbaolo"><b>itsbaolo/</b></a> JavaScript, GitHub Actions</samp><br>
-<samp>Questa pagina. Uno script legge i commit che faccio, anche quelli privati, e ridisegna le statistiche qui sotto ogni lunedì. Nessun servizio esterno, nessuna dipendenza.</samp>
+<samp>Questa pagina. Uno script legge i commit che faccio, anche quelli privati, e ridisegna le statistiche qui sotto ogni mattina. Nessun servizio esterno, nessuna dipendenza.</samp>
 
 <samp><b>homelab/</b> Proxmox, LXC, Docker</samp><br>
 <samp>Il server Proxmox che ho messo su e gestisco a casa: servizi in container isolati, dietro un reverse proxy, una VPN e il mio DNS privato. Non ha una repository pubblica.</samp>
