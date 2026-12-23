@@ -25,6 +25,19 @@ jobs:
         run: node scripts/schede.mjs "$RUNNER_TEMP/schede"
         env:
           GH_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+      # Grafici della versione 2, dal suo ramo. Se il ramo non c'è più, la galassia si aggiorna lo stesso.
+      - uses: actions/checkout@v6
+        id: v2
+        continue-on-error: true
+        with:
+          ref: v2
+          path: v2
+          persist-credentials: false
+      - name: Disegna i grafici della versione 2
+        if: steps.v2.outcome == 'success'
+        run: node v2/scripts/schede.mjs "$RUNNER_TEMP/schede/v2"
+        env:
+          GH_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
       # Un solo commit in un ramo a parte: niente cronologia che cresce e niente contribuzioni gonfiate.
       - name: Pubblica nel ramo schede
         working-directory: ${{ runner.temp }}/schede
