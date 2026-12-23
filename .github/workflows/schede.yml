@@ -2,7 +2,7 @@ name: Aggiorna schede
 
 on:
   schedule:
-    - cron: '17 4 * * 1' # ogni lunedì mattina
+    - cron: '17 4 * * *' # ogni mattina, le 5:17 o le 6:17 in Italia
   workflow_dispatch:
 
 permissions:

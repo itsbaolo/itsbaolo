@@ -162,7 +162,7 @@ const sfumature = (col, prefisso) =>
 
 function galassia(d, t) {
     const W = 900, H = 400, CX = 652, CY = 200, R = 178;
-    let seme = 20051; // seme fisso: la polvere è uguale ogni settimana
+    let seme = 20051; // seme fisso: la polvere è uguale a ogni aggiornamento
     const rnd = () => {
         seme = (seme + 0x6d2b79f5) | 0;
         let x = Math.imul(seme ^ (seme >>> 15), 1 | seme);
