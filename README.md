@@ -12,7 +12,7 @@
 
 typedef struct {
     const char *name, *from, *studies;
-    const char *languages[8], *homelab[4];
+    const char *languages[8], *homelab[8];
 } Person;
 
 int main(void) {
@@ -22,7 +22,8 @@ int main(void) {
         .studies   = "computer science",
         .languages = { "C", "Java", "JavaScript", "Rust",
                        "SQL", "HTML", "CSS", "Bootstrap" },
-        .homelab   = { "Proxmox", "private DNS", "too many services" },
+        .homelab   = { "Proxmox", "LXC", "VMs", "Docker", "VPN",
+                       "reverse proxy", "private DNS", "monitoring" },
     };
 
     printf("Hi, I'm %s. I think in %s.\n", paolo.name, paolo.languages[0]);
@@ -34,8 +35,16 @@ int main(void) {
 ## 🔨 What I'm up to
 
 - 🎬 Building [**Pellicola**](https://github.com/itsbaolo/pellicola), a Windows app in Rust for watching films from a Jellyfin server
-- 🖥️ Running my own Proxmox server at home, network and private DNS included
 - 🎓 Studying computer science at university
+
+## 🖥️ My homelab
+
+A Proxmox server I set up and run at home. What I work with on it:
+
+- **Virtualization:** Proxmox VE, LXC containers, virtual machines, Docker
+- **Networking:** private DNS, reverse proxy with Nginx Proxy Manager, remote access over VPN with Tailscale
+- **Monitoring:** Uptime Kuma for the services, MySpeed for the connection, WatchYourLAN for the devices on the network
+- **Self-hosted services:** Home Assistant for home automation, Jellyfin for media, Homepage as the dashboard
 
 </details>
 
@@ -48,7 +57,7 @@ int main(void) {
 
 typedef struct {
     const char *nome, *paese, *studia;
-    const char *linguaggi[8], *homelab[4];
+    const char *linguaggi[8], *homelab[8];
 } Persona;
 
 int main(void) {
@@ -58,7 +67,8 @@ int main(void) {
         .studia    = "informatica",
         .linguaggi = { "C", "Java", "JavaScript", "Rust",
                        "SQL", "HTML", "CSS", "Bootstrap" },
-        .homelab   = { "Proxmox", "DNS privato", "troppi servizi" },
+        .homelab   = { "Proxmox", "LXC", "VM", "Docker", "VPN",
+                       "reverse proxy", "DNS privato", "monitoraggio" },
     };
 
     printf("Ciao, sono %s. Penso in %s.\n", paolo.nome, paolo.linguaggi[0]);
@@ -70,8 +80,16 @@ int main(void) {
 ## 🔨 Cosa sto facendo
 
 - 🎬 Sviluppo [**Pellicola**](https://github.com/itsbaolo/pellicola), un'app per Windows in Rust per guardare i film di un server Jellyfin
-- 🖥️ Gestisco il mio server Proxmox a casa, rete e DNS privato compresi
 - 🎓 Studio informatica all'università
+
+## 🖥️ Il mio homelab
+
+Un server Proxmox che ho messo su e gestisco a casa. Ci lavoro con:
+
+- **Virtualizzazione:** Proxmox VE, container LXC, macchine virtuali, Docker
+- **Rete:** DNS privato, reverse proxy con Nginx Proxy Manager, accesso remoto in VPN con Tailscale
+- **Monitoraggio:** Uptime Kuma per i servizi, MySpeed per la connessione, WatchYourLAN per i dispositivi in rete
+- **Servizi self-hosted:** Home Assistant per la domotica, Jellyfin per film e serie, Homepage come pannello
 
 </details>
 
