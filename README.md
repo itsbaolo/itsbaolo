@@ -1,109 +1,93 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/galassia-dark.svg">
-  <img alt="Ciao! I'm Paolo. A galaxy where every bright star is one of my commits" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/galassia-light.svg" width="100%">
-</picture>
+<details open name="lang"><summary><samp><b>LANG=en_US.UTF-8</b> English</samp></summary>
 
-<details open name="lang"><summary><b>English</b></summary>
+### <samp>$ cat about</samp>
 
-## 📖 About me
+<samp>I'm Paolo, a computer science student from Italy, working towards my bachelor's degree. I like the lower layers: operating systems, low-level programming and networks.</samp>
 
-Computer science student working towards a bachelor's degree. I focus on operating systems, low-level programming and network infrastructure.
+<samp>Right now I'm building <a href="https://github.com/itsbaolo/pellicola">Pellicola</a>, a Windows app for watching films from your own media server, and running a server at home.</samp>
 
-```c
-#include <stdio.h>
+### <samp>$ ls skills/*</samp>
 
-typedef struct {
-    const char *name, *from, *studies;
-    const char *languages[4], *web[7], *systems[5];
-} Person;
+<pre>
+<b>skills/languages:</b>
+C  Java  JavaScript  Rust
 
-int main(void) {
-    const Person paolo = {
-        .name      = "Paolo",
-        .from      = "Italy",
-        .studies   = "computer science",
-        .languages = { "C", "Java", "JavaScript", "Rust" },
-        .web       = { "Java Servlets", "JSP", "Maven", "MySQL",
-                       "HTML", "CSS", "Bootstrap" },
-        .systems   = { "Proxmox", "Docker", "Linux", "VPN",
-                       "private DNS" },
-    };
+<b>skills/web:</b>
+Java Servlets  JSP  Maven  MySQL
+HTML  CSS  Bootstrap
 
-    printf("Hi, I'm %s. I think in %s.\n", paolo.name, paolo.languages[0]);
-    puts("Server down? It was the DNS.");
-    return 0;
-}
-```
+<b>skills/systems:</b>
+Linux  Proxmox  Docker
+VPN  private DNS
+</pre>
 
-## 🔨 What I'm up to
+### <samp>$ ls projects/</samp>
 
-- 🎬 Building [**Pellicola**](https://github.com/itsbaolo/pellicola), a Windows app in Rust for watching films from a Jellyfin server
-- ⚙️ Digging into how operating systems and networks work on the inside
-- 🤖 Exploring agentic programming: multi-agent architectures and structured workflows
+<samp><a href="https://github.com/itsbaolo/pellicola"><b>pellicola/</b></a> Rust, Slint, libmpv</samp><br>
+<samp>Native Windows app for watching films from a Jellyfin server. It plays the original file with libmpv and draws the interface in the same OpenGL window, with no embedded browser. <a href="https://github.com/itsbaolo/pellicola/releases/latest">Download the latest version</a>.</samp>
 
-## 🖥️ My homelab
+<samp><a href="https://github.com/itsbaolo/itsbaolo"><b>itsbaolo/</b></a> JavaScript, GitHub Actions</samp><br>
+<samp>This page. A script reads the commits I make, private ones included, and redraws the stats below every Monday. No external services, no dependencies.</samp>
 
-A Proxmox server I set up and run at home, where I practise self-hosting, container isolation and home network security. What's on it:
+<samp><b>homelab/</b> Proxmox, LXC, Docker</samp><br>
+<samp>The Proxmox server I set up and run at home: self-hosted services in isolated containers, behind a reverse proxy, a VPN and my own private DNS. It has no public repository.</samp>
 
-- **Virtualization:** Proxmox VE, LXC containers, virtual machines, Docker
-- **Networking:** private DNS, reverse proxy with Nginx Proxy Manager, remote access over VPN with Tailscale
-- **Monitoring:** Uptime Kuma for the services, MySpeed for the connection, WatchYourLAN for the devices on the network
-- **Self-hosted services:** Home Assistant for home automation, Jellyfin for media, Homepage as the dashboard
+### <samp>$ ./github-stats</samp>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/linguaggi-dark.svg"><img alt="Commits by programming language" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/linguaggi-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/ore-dark.svg"><img alt="Commits by hour of the day, Italian time" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/ore-light.svg"></picture>
+
+### <samp>$ tail -f currently-learning</samp>
+
+- <samp><b>Operating systems and networks</b>: how they work inside, and how to manage basic services</samp>
+- <samp><b>Agentic programming</b>: multi-agent architectures and structured workflows</samp>
+- <samp><b>Home security</b>: container isolation and a safer home network</samp>
 
 </details>
 
-<details name="lang"><summary><b>Italiano</b></summary>
+<details name="lang"><summary><samp><b>LANG=it_IT.UTF-8</b> Italiano</samp></summary>
 
-## 📖 Chi sono
+### <samp>$ cat about</samp>
 
-Studente della triennale di informatica. Mi concentro su sistemi operativi, programmazione a basso livello e infrastruttura di rete.
+<samp>Sono Paolo, studente della triennale di informatica. Mi piacciono i livelli più bassi: sistemi operativi, programmazione a basso livello e reti.</samp>
 
-```c
-#include <stdio.h>
+<samp>In questo periodo sviluppo <a href="https://github.com/itsbaolo/pellicola">Pellicola</a>, un'app per Windows per guardare i film del proprio server, e gestisco un server a casa.</samp>
 
-typedef struct {
-    const char *nome, *paese, *studia;
-    const char *linguaggi[4], *web[7], *sistemi[5];
-} Persona;
+### <samp>$ ls skills/*</samp>
 
-int main(void) {
-    const Persona paolo = {
-        .nome      = "Paolo",
-        .paese     = "Italia",
-        .studia    = "informatica",
-        .linguaggi = { "C", "Java", "JavaScript", "Rust" },
-        .web       = { "Java Servlets", "JSP", "Maven", "MySQL",
-                       "HTML", "CSS", "Bootstrap" },
-        .sistemi   = { "Proxmox", "Docker", "Linux", "VPN",
-                       "DNS privato" },
-    };
+<pre>
+<b>skills/languages:</b>
+C  Java  JavaScript  Rust
 
-    printf("Ciao, sono %s. Penso in %s.\n", paolo.nome, paolo.linguaggi[0]);
-    puts("Server offline? Era il DNS.");
-    return 0;
-}
-```
+<b>skills/web:</b>
+Java Servlets  JSP  Maven  MySQL
+HTML  CSS  Bootstrap
 
-## 🔨 Cosa sto facendo
+<b>skills/systems:</b>
+Linux  Proxmox  Docker
+VPN  DNS privato
+</pre>
 
-- 🎬 Sviluppo [**Pellicola**](https://github.com/itsbaolo/pellicola), un'app per Windows in Rust per guardare i film di un server Jellyfin
-- ⚙️ Approfondisco come funzionano dentro i sistemi operativi e le reti
-- 🤖 Esploro la programmazione agentica: architetture multi-agente e workflow strutturati
+### <samp>$ ls projects/</samp>
 
-## 🖥️ Il mio homelab
+<samp><a href="https://github.com/itsbaolo/pellicola"><b>pellicola/</b></a> Rust, Slint, libmpv</samp><br>
+<samp>App nativa per Windows per guardare i film di un server Jellyfin. Riproduce il file originale con libmpv e disegna l'interfaccia nella stessa finestra OpenGL, senza un browser incorporato. <a href="https://github.com/itsbaolo/pellicola/releases/latest">Scarica l'ultima versione</a>.</samp>
 
-Un server Proxmox che ho messo su e gestisco a casa, dove faccio pratica con self-hosting, isolamento dei container e sicurezza della rete domestica. Cosa c'è sopra:
+<samp><a href="https://github.com/itsbaolo/itsbaolo"><b>itsbaolo/</b></a> JavaScript, GitHub Actions</samp><br>
+<samp>Questa pagina. Uno script legge i commit che faccio, anche quelli privati, e ridisegna le statistiche qui sotto ogni lunedì. Nessun servizio esterno, nessuna dipendenza.</samp>
 
-- **Virtualizzazione:** Proxmox VE, container LXC, macchine virtuali, Docker
-- **Rete:** DNS privato, reverse proxy con Nginx Proxy Manager, accesso remoto in VPN con Tailscale
-- **Monitoraggio:** Uptime Kuma per i servizi, MySpeed per la connessione, WatchYourLAN per i dispositivi in rete
-- **Servizi self-hosted:** Home Assistant per la domotica, Jellyfin per film e serie, Homepage come pannello
+<samp><b>homelab/</b> Proxmox, LXC, Docker</samp><br>
+<samp>Il server Proxmox che ho messo su e gestisco a casa: servizi in container isolati, dietro un reverse proxy, una VPN e il mio DNS privato. Non ha una repository pubblica.</samp>
+
+### <samp>$ ./github-stats</samp>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/linguaggi-dark.svg"><img alt="Commit per linguaggio di programmazione" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/linguaggi-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/ore-dark.svg"><img alt="Commit per ora del giorno" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/v2/ore-light.svg"></picture>
+
+### <samp>$ tail -f currently-learning</samp>
+
+- <samp><b>Sistemi operativi e reti</b>: come funzionano dentro e come si gestiscono i servizi di base</samp>
+- <samp><b>Programmazione agentica</b>: architetture multi-agente e workflow strutturati</samp>
+- <samp><b>Sicurezza di casa</b>: isolamento dei container e una rete domestica più sicura</samp>
 
 </details>
-
-## 📊 GitHub stats
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/ore-dark.svg"><img alt="Commits by hour of the day" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/ore-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/linguaggi-dark.svg"><img alt="Commits and repositories by language" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/linguaggi-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/mesi-dark.svg"><img alt="Commits by month over the last year" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/mesi-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/numeri-dark.svg"><img alt="Contributions, commits, repositories and stars" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/numeri-light.svg"></picture>
