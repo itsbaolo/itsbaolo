@@ -16,7 +16,6 @@ const gh = async (...args) => {
     }
 };
 const gql = async query => JSON.parse(await gh('graphql', '-f', `query=${query}`)).data.viewer;
-const somma = v => v.reduce((a, b) => a + b, 0);
 const conta = (v, chiave) => v.reduce((m, x) => m.set(chiave(x), (m.get(chiave(x)) ?? 0) + 1), new Map());
 
 // ---------- dati ----------
@@ -62,10 +61,11 @@ ${corpo}
 `;
 
 function linguaggi(commit, t) {
-    const ordine = [...conta(commit, c => c.lingua)].sort((a, b) => b[1] - a[1]);
-    const voci = ordine.length > MAX_LINGUAGGI
-        ? [...ordine.slice(0, MAX_LINGUAGGI - 1), ['Other', somma(ordine.slice(MAX_LINGUAGGI - 1).map(([, n]) => n))]]
-        : ordine;
+    const ordina = v => [...conta(v, l => l)].sort((a, b) => b[1] - a[1]);
+    const classifica = ordina(commit.map(c => c.lingua)).map(([l]) => l);
+    // Stessa regola della versione 1, così i due profili mostrano gli stessi gruppi.
+    const prime = new Set(classifica.length > MAX_LINGUAGGI ? classifica.filter(l => l !== 'Other').slice(0, MAX_LINGUAGGI - 1) : classifica);
+    const voci = ordina(commit.map(c => (prime.has(c.lingua) ? c.lingua : 'Other')));
     const righe = voci.map(([l, n], i) => {
         const y = 48 + i * 25, largo = Math.max(2, (n / Math.max(...voci.map(v => v[1]))) * 232);
         return `<text x="0" y="${y}">${xml(l)}</text><rect x="100" y="${y - 12}" width="${f(largo)}" height="15" fill="${t.barra}"/><text x="${f(110 + largo)}" y="${y}">${n}</text>`;
