@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/main/assets/intro-dark.svg">
-  <img alt="Ciao! I'm Paolo" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/main/assets/intro-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/galassia-dark.svg">
+  <img alt="Ciao! I'm Paolo. A galaxy where every bright star is one of my commits" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/galassia-light.svg" width="100%">
 </picture>
 
 <details open name="lang"><summary><b>English</b></summary>
@@ -103,8 +103,7 @@ Un server Proxmox che ho messo su e gestisco a casa, dove faccio pratica con sel
 
 ## 📊 GitHub stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/profile-dark.svg"><img alt="Contributions in the last year" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/profile-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/repos-dark.svg"><img alt="Top languages by repo" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/repos-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/commits-dark.svg"><img alt="Top languages by commit" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/commits-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/stats-dark.svg"><img alt="Stats: stars, commits, pull requests and issues" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/hours-dark.svg"><img alt="Commits per hour of the day" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/hours-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/ore-dark.svg"><img alt="Commits by hour of the day" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/ore-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/linguaggi-dark.svg"><img alt="Commits and repositories by language" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/linguaggi-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/mesi-dark.svg"><img alt="Commits by month over the last year" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/mesi-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/numeri-dark.svg"><img alt="Contributions, commits, repositories and stars" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/numeri-light.svg"></picture>
