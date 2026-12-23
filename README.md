@@ -74,3 +74,11 @@ int main(void) {
 - 🎓 Studio informatica all'università
 
 </details>
+
+## 📊 GitHub stats
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/profile-dark.svg"><img alt="Contributions in the last year" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/profile-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/repos-dark.svg"><img alt="Top languages by repo" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/repos-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/commits-dark.svg"><img alt="Top languages by commit" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/commits-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/stats-dark.svg"><img alt="Stats: stars, commits, pull requests and issues" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/hours-dark.svg"><img alt="Commits per hour of the day" src="https://raw.githubusercontent.com/itsbaolo/itsbaolo/schede/hours-light.svg"></picture>
