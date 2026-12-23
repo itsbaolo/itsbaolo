@@ -17,16 +17,27 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          repository: ${{ github.repository_owner }}/github-profile-summary-cards
-          ref: d33028a50d50912cfa3f9f8e158022898cbdef59 # ramo schede-private
+          path: profilo
+          persist-credentials: false
+      # Modelli grafici del progetto originale, fermi a una versione controllata.
+      - uses: actions/checkout@v6
+        with:
+          repository: vn7n24fzkq/github-profile-summary-cards
+          ref: 013f426c6138c2ae6950be05416128a1b358a6d5
+          path: strumento
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
-          node-version-file: '.node-version'
+          node-version-file: 'strumento/.node-version'
           cache: 'npm'
+          cache-dependency-path: 'strumento/package-lock.json'
       - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: strumento
       - name: Genera le schede
-        run: npx ts-node scripts/schede-private.ts "$RUNNER_TEMP/schede"
+        working-directory: strumento
+        run: |
+          cp ../profilo/scripts/schede.ts scripts/
+          npx ts-node scripts/schede.ts "$RUNNER_TEMP/schede"
         env:
           GH_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
       # Un solo commit in un ramo a parte: niente cronologia che cresce e niente contribuzioni gonfiate.
